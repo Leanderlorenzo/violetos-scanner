@@ -1,0 +1,198 @@
+@import './scan.css';
+@font-face {
+  font-family: Inter;
+  src: url(./inter.woff2);
+}
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #171717;
+  background: #fff;
+  font-synthesis: none;
+  -webkit-text-size-adjust: 100%;
+}
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+body,
+main {
+  margin: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+button,
+input {
+  font: inherit;
+  appearance: none;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  outline-offset: 1px;
+}
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:focus-visible {
+  outline: 2px solid #828497;
+}
+button:active {
+  opacity: 0.68;
+}
+[hidden] {
+  display: none !important;
+}
+main {
+  position: relative;
+}
+#sheet {
+  padding: 0;
+  width: min(356px, 92vw);
+  border: 0;
+  box-shadow:
+    0 18px 76px #24243328,
+    0 1px 3px #0002;
+  border-radius: 26px;
+  color: #141414;
+  overflow: hidden;
+  max-height: 89dvh;
+}
+#sheet[open] {
+  animation: arrive 0.21s cubic-bezier(0.2, 0.88, 0.18, 1.07);
+}
+@keyframes arrive {
+  from {
+    transform: translateY(18px) scale(0.968);
+    opacity: 0.1;
+  }
+}
+dialog::backdrop {
+  background: #1d1e242a;
+  backdrop-filter: blur(9px);
+}
+#sheet section {
+  padding: 16px;
+  max-height: 86dvh;
+  overflow: auto;
+  touch-action: pan-y;
+}
+#sheet header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 0 13px 6px;
+  font-size: 23px;
+  letter-spacing: -0.04em;
+}
+#sheet button {
+  font-size: 16px;
+  padding: 14px;
+  border-radius: 16px;
+  background: #f1f1f1;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+#sheet header button {
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+.homeLine {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 116px;
+  height: 28px;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  z-index: 3;
+}
+.homeLine:before {
+  content: '';
+  width: 49px;
+  height: 3px;
+  background: #aaa;
+  border-radius: 2px;
+  display: block;
+}
+.studioPage {
+  position: relative;
+  width: min(100%, 460px);
+  margin: auto;
+  height: 100%;
+  color: #151515;
+  font:
+    400 17px/1.16 Inter,
+    sans-serif;
+  container-type: inline-size;
+  --panel: #efefef;
+  --ink: #151515;
+  --muted: #606060;
+  /* Shared gutters for Scanner on the 360px Studio screen. */
+  --edge: 5cqw;
+  --g: 2.78cqw;
+  --radius: 6.1cqw;
+  --in: 4.45cqw;
+  --safe: max(2px, env(safe-area-inset-bottom));
+  --start: max(env(safe-area-inset-top), clamp(12px, 4.5dvh, 36px));
+}
+.studioPage :where(h2, h3, p, figure) {
+  margin: 0;
+  font-weight: 400;
+}
+.studioPage a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+.studioPage :where(button, a):focus-visible {
+  outline: 2px solid #555;
+  outline-offset: -2px;
+}
+.studioPage :where(.nutrition) {
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+.studioPage *::-webkit-scrollbar {
+  display: none;
+}
+.scribble {
+  width: 6cqw;
+  height: 6cqw;
+  display: block;
+  flex-shrink: 0;
+}
+.footOS {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: calc(26px + var(--safe));
+  pointer-events: none;
+  background: #fff;
+  z-index: 4;
+}
+.footOS .homeLine {
+  pointer-events: auto;
+  bottom: var(--safe);
+}

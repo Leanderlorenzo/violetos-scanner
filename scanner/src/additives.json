@@ -1,0 +1,2686 @@
+{
+ "E100": [
+  "Curcumin",
+  "colour"
+ ],
+ "E1000": [
+  "Cholic acid",
+  ""
+ ],
+ "E1001": [
+  "Choline salt",
+  ""
+ ],
+ "E1001I": [
+  "Choline acetate",
+  ""
+ ],
+ "E1001II": [
+  "Choline carbonate",
+  ""
+ ],
+ "E1001IV": [
+  "Choline citrate",
+  ""
+ ],
+ "E1001V": [
+  "Choline tartrate",
+  ""
+ ],
+ "E1001VI": [
+  "Choline lactate",
+  ""
+ ],
+ "E101": [
+  "Riboflavins",
+  "colour"
+ ],
+ "E101A": [
+  "E101a food additive",
+  "colour"
+ ],
+ "E101I": [
+  "Riboflavin",
+  "colour"
+ ],
+ "E101II": [
+  "Riboflavin-5′-phosphate",
+  "colour"
+ ],
+ "E101III": [
+  "Riboflavin from Bacillus subtilis",
+  ""
+ ],
+ "E101IV": [
+  "Riboflavin from Ashbya gossypii",
+  ""
+ ],
+ "E102": [
+  "Tartrazine",
+  "colour"
+ ],
+ "E103": [
+  "Alkannin",
+  ""
+ ],
+ "E104": [
+  "Quinoline yellow",
+  "colour"
+ ],
+ "E105": [
+  "Fast Yellow AB",
+  ""
+ ],
+ "E106": [
+  "Flavin mononucleotide",
+  ""
+ ],
+ "E107": [
+  "Yellow 2G",
+  ""
+ ],
+ "E110": [
+  "Sunset yellow FCF",
+  "colour"
+ ],
+ "E1100": [
+  "Alpha-Amylase",
+  ""
+ ],
+ "E1100IV": [
+  "Alpha-Amylase from Bacillus megaterium expressed in Bacillus subtilis",
+  ""
+ ],
+ "E1101": [
+  "Protease",
+  "stabiliser"
+ ],
+ "E1101V": [
+  "Protease from Streptomyces fradiae",
+  ""
+ ],
+ "E1101VI": [
+  "Proteases from Bacillus subtilis",
+  ""
+ ],
+ "E1102": [
+  "Glucose oxidase",
+  "antioxidant"
+ ],
+ "E1103": [
+  "Invertase",
+  "stabiliser"
+ ],
+ "E1104": [
+  "Lipase",
+  ""
+ ],
+ "E1105": [
+  "Lysozyme",
+  "preservative"
+ ],
+ "E111": [
+  "Orange GGN",
+  ""
+ ],
+ "E120": [
+  "Cochineal",
+  "colour"
+ ],
+ "E1200": [
+  "Polydextrose",
+  "humectant, stabiliser"
+ ],
+ "E1201": [
+  "Polyvinylpyrrolidone",
+  "emulsifier, stabiliser"
+ ],
+ "E1202": [
+  "Polyvinylpolypyrrolidone",
+  "stabiliser"
+ ],
+ "E1203": [
+  "Polyvinyl alcohol",
+  "thickener"
+ ],
+ "E1204": [
+  "Pullulan",
+  "thickener"
+ ],
+ "E1205": [
+  "Basic methacrylate copolymer",
+  ""
+ ],
+ "E1206": [
+  "Neutral methacrylate copolymer",
+  ""
+ ],
+ "E1207": [
+  "Anionic methacrylate copolymer",
+  ""
+ ],
+ "E1208": [
+  "Polyvinylpyrrolidone-vinyl acetate copolymer",
+  ""
+ ],
+ "E1209": [
+  "Polyvinyl alcohol-polyethylene glycol-graft-co-polymer",
+  ""
+ ],
+ "E121": [
+  "Citrus Red 2",
+  ""
+ ],
+ "E1210": [
+  "Carbomer",
+  ""
+ ],
+ "E122": [
+  "Azorubine",
+  "colour"
+ ],
+ "E123": [
+  "Amaranth",
+  "colour"
+ ],
+ "E124": [
+  "Ponceau 4r",
+  "colour"
+ ],
+ "E125": [
+  "Scarlet GN",
+  ""
+ ],
+ "E127": [
+  "Erythrosine",
+  "colour"
+ ],
+ "E128": [
+  "Red 2G",
+  "colour"
+ ],
+ "E129": [
+  "Allura red",
+  "colour"
+ ],
+ "E130": [
+  "Indanthrene blue RS",
+  ""
+ ],
+ "E131": [
+  "Patent blue v",
+  ""
+ ],
+ "E132": [
+  "Indigotine",
+  "colour"
+ ],
+ "E133": [
+  "Brilliant blue FCF",
+  "colour"
+ ],
+ "E140": [
+  "Chlorophylls and Chlorophyllins",
+  "colour"
+ ],
+ "E1400": [
+  "Dextrin",
+  "carrier, emulsifier"
+ ],
+ "E1401": [
+  "Acid-treated modified starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1402": [
+  "Alkaline modified starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1403": [
+  "Bleached starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1404": [
+  "Oxidised starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1405": [
+  "Enzyme treated starch",
+  "emulsifier, stabiliser"
+ ],
+ "E140I": [
+  "Chlorophylls",
+  "colour"
+ ],
+ "E140II": [
+  "Chlorophyllins",
+  "colour"
+ ],
+ "E141": [
+  "Copper complexes of chlorophylls and chlorophyllins",
+  "colour"
+ ],
+ "E1410": [
+  "Monostarch phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E1411": [
+  "Distarch glycerol",
+  "emulsifier, stabiliser"
+ ],
+ "E1412": [
+  "Distarch phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E1413": [
+  "Phosphated distarch phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E1414": [
+  "Acetylated distarch phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E141I": [
+  "Copper complexes of chlorophylls",
+  "colour"
+ ],
+ "E141II": [
+  "Copper complexes of chlorophyllins",
+  "colour"
+ ],
+ "E142": [
+  "Green s",
+  ""
+ ],
+ "E1420": [
+  "Acetylated starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1421": [
+  "Mono starch acetate",
+  "emulsifier, stabiliser"
+ ],
+ "E1422": [
+  "Acetylated distarch adipate",
+  "emulsifier, stabiliser"
+ ],
+ "E1423": [
+  "Acetylated distarch glycerol",
+  "emulsifier, stabiliser"
+ ],
+ "E143": [
+  "Fast Green FCF",
+  "colour"
+ ],
+ "E1430": [
+  "Distarch glycerine",
+  "emulsifier, stabiliser"
+ ],
+ "E1440": [
+  "Hydroxypropyl starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1441": [
+  "Hydroxy propyl distarch glycerine",
+  "emulsifier, stabiliser"
+ ],
+ "E1442": [
+  "Hydroxypropyl distarch phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E1443": [
+  "Hydroxy propyl distarch glycerol",
+  "emulsifier, stabiliser"
+ ],
+ "E1450": [
+  "Starch sodium octenyl succinate",
+  "emulsifier, stabiliser"
+ ],
+ "E1451": [
+  "Acetylated oxidised starch",
+  "emulsifier, stabiliser"
+ ],
+ "E1452": [
+  "Starch aluminium octenyl succinate",
+  "emulsifier, stabiliser"
+ ],
+ "E150": [
+  "Caramel",
+  ""
+ ],
+ "E1503": [
+  "Castor oil",
+  "carrier, emulsifier"
+ ],
+ "E1504": [
+  "Ethyl acetate",
+  "carrier"
+ ],
+ "E1505": [
+  "Triethyl citrate",
+  "carrier, emulsifier"
+ ],
+ "E150A": [
+  "Plain caramel",
+  "colour"
+ ],
+ "E150B": [
+  "Caustic sulphite caramel",
+  "colour"
+ ],
+ "E150C": [
+  "Ammonia caramel",
+  "colour"
+ ],
+ "E150D": [
+  "Sulphite ammonia caramel",
+  "colour"
+ ],
+ "E151": [
+  "Brilliant black bn",
+  "colour"
+ ],
+ "E1510": [
+  "Ethanol",
+  ""
+ ],
+ "E1517": [
+  "Glyceryl diacetate",
+  ""
+ ],
+ "E1518": [
+  "Glyceryl triacetate",
+  "carrier, emulsifier"
+ ],
+ "E1519": [
+  "Benzyl alcohol",
+  ""
+ ],
+ "E152": [
+  "Black 7984",
+  ""
+ ],
+ "E1520": [
+  "Propylene glycol",
+  "emulsifier, humectant"
+ ],
+ "E1521": [
+  "Polyethylene glycol",
+  ""
+ ],
+ "E153": [
+  "Vegetable carbon",
+  ""
+ ],
+ "E154": [
+  "Brown FK",
+  ""
+ ],
+ "E155": [
+  "Brown ht",
+  "colour"
+ ],
+ "E160": [
+  "Carotenoids",
+  ""
+ ],
+ "E160A": [
+  "Carotene",
+  "colour"
+ ],
+ "E160AI": [
+  "Beta-carotene",
+  "colour"
+ ],
+ "E160AII": [
+  "Plant carotenes",
+  "colour"
+ ],
+ "E160AIII": [
+  "Beta-carotene from blakeslea trispora",
+  "colour"
+ ],
+ "E160AIV": [
+  "Algal carotenes",
+  "colour"
+ ],
+ "E160B": [
+  "Annatto",
+  "colour"
+ ],
+ "E160BI": [
+  "Annatto bixin",
+  "colour"
+ ],
+ "E160BII": [
+  "Annatto norbixin",
+  "colour"
+ ],
+ "E160BIII": [
+  "Oil-extracted annatto",
+  ""
+ ],
+ "E160C": [
+  "Paprika extract",
+  "colour"
+ ],
+ "E160D": [
+  "Lycopene",
+  "colour"
+ ],
+ "E160DI": [
+  "Lycopene‚ synthetic",
+  ""
+ ],
+ "E160DII": [
+  "Lycopene‚ tomato",
+  ""
+ ],
+ "E160DIII": [
+  "Lycopene‚ Blakeslea trispora",
+  ""
+ ],
+ "E160E": [
+  "Beta-apo-8′-carotenal (c30)",
+  "colour"
+ ],
+ "E160F": [
+  "Ethyl ester of beta-apo-8'-carotenic acid (C 30)",
+  "colour"
+ ],
+ "E161": [
+  "Xanthophylls",
+  ""
+ ],
+ "E161A": [
+  "Flavoxanthin",
+  ""
+ ],
+ "E161B": [
+  "Lutein",
+  "colour"
+ ],
+ "E161BI": [
+  "Lutein from Tagetes erecta",
+  ""
+ ],
+ "E161BIII": [
+  "Lutein esters from Tagetes erecta",
+  ""
+ ],
+ "E161C": [
+  "Cryptoaxanthin",
+  ""
+ ],
+ "E161D": [
+  "Rubixanthin",
+  ""
+ ],
+ "E161E": [
+  "Violaxanthin",
+  ""
+ ],
+ "E161F": [
+  "Rhodoxanthin",
+  ""
+ ],
+ "E161G": [
+  "Canthaxanthin",
+  "colour"
+ ],
+ "E161H": [
+  "Zeaxanthin",
+  "colour"
+ ],
+ "E161HI": [
+  "Zeaxanthin‚ synthetic",
+  ""
+ ],
+ "E161I": [
+  "Citranaxanthin",
+  ""
+ ],
+ "E161J": [
+  "Astaxanthin",
+  ""
+ ],
+ "E162": [
+  "Beetroot red",
+  "colour"
+ ],
+ "E163": [
+  "Anthocyanins",
+  "colour"
+ ],
+ "E163A": [
+  "Cyanidin",
+  "colour"
+ ],
+ "E163B": [
+  "Delphinidin",
+  "colour"
+ ],
+ "E163C": [
+  "Malvidin",
+  "colour"
+ ],
+ "E163D": [
+  "Pelargonidin",
+  "colour"
+ ],
+ "E163E": [
+  "Peonidin",
+  "colour"
+ ],
+ "E163F": [
+  "Petunidin",
+  "colour"
+ ],
+ "E164": [
+  "Saffron",
+  ""
+ ],
+ "E165": [
+  "Gardenia Blue",
+  ""
+ ],
+ "E166": [
+  "Sandalwood",
+  ""
+ ],
+ "E170": [
+  "Calcium carbonates",
+  ""
+ ],
+ "E170I": [
+  "Calcium carbonate",
+  "colour, stabiliser"
+ ],
+ "E170II": [
+  "Calcium hydrogen carbonate",
+  ""
+ ],
+ "E171": [
+  "Titanium dioxide",
+  "colour"
+ ],
+ "E172": [
+  "Iron oxides and iron hydroxides",
+  "colour"
+ ],
+ "E172I": [
+  "Black iron oxide",
+  "colour"
+ ],
+ "E172II": [
+  "Red iron oxide",
+  "colour"
+ ],
+ "E172III": [
+  "Yellow iron oxide",
+  "colour"
+ ],
+ "E173": [
+  "Aluminium",
+  ""
+ ],
+ "E174": [
+  "Silver",
+  ""
+ ],
+ "E175": [
+  "Gold",
+  ""
+ ],
+ "E180": [
+  "Litholrubine bk",
+  ""
+ ],
+ "E181": [
+  "Tannin",
+  "colour, emulsifier"
+ ],
+ "E182": [
+  "Orcein",
+  ""
+ ],
+ "E200": [
+  "Sorbic acid",
+  "preservative"
+ ],
+ "E201": [
+  "Sodium sorbate",
+  "preservative"
+ ],
+ "E202": [
+  "Potassium sorbate",
+  "preservative"
+ ],
+ "E203": [
+  "Calcium sorbate",
+  "preservative"
+ ],
+ "E209": [
+  "Heptylparaben",
+  ""
+ ],
+ "E210": [
+  "Benzoic acid",
+  "preservative"
+ ],
+ "E211": [
+  "Sodium benzoate",
+  "preservative"
+ ],
+ "E212": [
+  "Potassium benzoate",
+  "preservative"
+ ],
+ "E213": [
+  "Calcium benzoate",
+  "preservative"
+ ],
+ "E214": [
+  "Ethyl p-hydroxybenzoate",
+  "preservative"
+ ],
+ "E215": [
+  "Sodium ethyl p-hydroxybenzoate",
+  ""
+ ],
+ "E216": [
+  "Propyl para-hydroxybenzoate",
+  ""
+ ],
+ "E217": [
+  "Sodium propyl para-hydroxybenzoate",
+  ""
+ ],
+ "E218": [
+  "Methyl p-hydroxybenzoate",
+  "preservative"
+ ],
+ "E219": [
+  "Sodium methyl p-hydroxybenzoate",
+  ""
+ ],
+ "E220": [
+  "Sulphur dioxide",
+  "antioxidant, preservative"
+ ],
+ "E221": [
+  "Sodium sulphite",
+  "antioxidant, preservative"
+ ],
+ "E222": [
+  "Sodium bisulphite",
+  "antioxidant, preservative"
+ ],
+ "E223": [
+  "Sodium metabisulphite",
+  "antioxidant, preservative"
+ ],
+ "E224": [
+  "Potassium metabisulphite",
+  "antioxidant, preservative"
+ ],
+ "E225": [
+  "Calcium Disulphite",
+  "antioxidant, preservative"
+ ],
+ "E226": [
+  "Calcium sulphite",
+  ""
+ ],
+ "E227": [
+  "Calcium bisulphite",
+  ""
+ ],
+ "E228": [
+  "Potassium bisulphite",
+  ""
+ ],
+ "E230": [
+  "Biphenyl",
+  "preservative"
+ ],
+ "E231": [
+  "Orthophenyl phenol",
+  "preservative"
+ ],
+ "E232": [
+  "Sodium orthophenyl phenol",
+  "preservative"
+ ],
+ "E233": [
+  "Thiabendazole",
+  ""
+ ],
+ "E234": [
+  "Nisin",
+  "preservative"
+ ],
+ "E235": [
+  "Natamycin",
+  "preservative"
+ ],
+ "E236": [
+  "Formic acid",
+  ""
+ ],
+ "E237": [
+  "Sodium formiate",
+  ""
+ ],
+ "E238": [
+  "Calcium formiate",
+  ""
+ ],
+ "E239": [
+  "Hexamethylene tetramine",
+  "preservative"
+ ],
+ "E240": [
+  "Formaldehyde",
+  ""
+ ],
+ "E241": [
+  "Gum Guaicum",
+  ""
+ ],
+ "E242": [
+  "Dimethyl dicarbonate",
+  "preservative"
+ ],
+ "E243": [
+  "Ethyl lauroyl arginate",
+  "preservative"
+ ],
+ "E246": [
+  "Glycolipids",
+  ""
+ ],
+ "E249": [
+  "Potassium nitrite",
+  "preservative"
+ ],
+ "E250": [
+  "Sodium nitrite",
+  "preservative"
+ ],
+ "E251": [
+  "Sodium nitrate",
+  "preservative"
+ ],
+ "E252": [
+  "Potassium nitrate",
+  "preservative"
+ ],
+ "E260": [
+  "Acetic acid",
+  "preservative"
+ ],
+ "E261": [
+  "Potassium acetates",
+  "preservative"
+ ],
+ "E261II": [
+  "Potassium diacetate",
+  ""
+ ],
+ "E262": [
+  "Sodium acetates",
+  "preservative, sequestrant"
+ ],
+ "E262I": [
+  "Sodium acetate",
+  "preservative, sequestrant"
+ ],
+ "E262II": [
+  "Sodium diacetate",
+  "preservative, sequestrant"
+ ],
+ "E263": [
+  "Calcium acetate",
+  "preservative, stabiliser"
+ ],
+ "E264": [
+  "Ammonium acetate",
+  ""
+ ],
+ "E265": [
+  "Dehydroacetic acid",
+  ""
+ ],
+ "E266": [
+  "Sodium dehydroacetate",
+  ""
+ ],
+ "E267": [
+  "Buffered vinegar",
+  ""
+ ],
+ "E270": [
+  "Lactic acid",
+  ""
+ ],
+ "E280": [
+  "Propionic acid",
+  "preservative"
+ ],
+ "E281": [
+  "Sodium propionate",
+  "preservative"
+ ],
+ "E282": [
+  "Calcium propionate",
+  "preservative"
+ ],
+ "E283": [
+  "Potassium propionate",
+  "preservative"
+ ],
+ "E284": [
+  "Boric acid",
+  ""
+ ],
+ "E285": [
+  "Sodium tetraborate (borax)",
+  ""
+ ],
+ "E290": [
+  "Carbon dioxide",
+  "preservative, propellent gas"
+ ],
+ "E296": [
+  "Malic acid",
+  ""
+ ],
+ "E297": [
+  "Fumaric acid",
+  ""
+ ],
+ "E300": [
+  "Ascorbic acid",
+  "antioxidant, sequestrant"
+ ],
+ "E301": [
+  "Sodium ascorbate",
+  "antioxidant"
+ ],
+ "E302": [
+  "Calcium ascorbate",
+  "antioxidant"
+ ],
+ "E303": [
+  "Potassium ascorbate",
+  ""
+ ],
+ "E304": [
+  "Fatty acid esters of ascorbic acid",
+  "antioxidant"
+ ],
+ "E304I": [
+  "Ascorbyl palmitate",
+  "antioxidant"
+ ],
+ "E304II": [
+  "Ascorbyl stearate",
+  "antioxidant"
+ ],
+ "E306": [
+  "Tocopherol-rich extract",
+  ""
+ ],
+ "E307": [
+  "Alpha-tocopherol",
+  ""
+ ],
+ "E307A": [
+  "D-Alpha-tocopherol",
+  "antioxidant"
+ ],
+ "E307B": [
+  "Concentrated tocopherol",
+  "antioxidant"
+ ],
+ "E307C": [
+  "DL-Alpha-tocopherol",
+  "antioxidant"
+ ],
+ "E308": [
+  "Gamme-tocopherol",
+  ""
+ ],
+ "E309": [
+  "Delta-tocopherol",
+  ""
+ ],
+ "E310": [
+  "Propyl gallate",
+  "antioxidant"
+ ],
+ "E311": [
+  "Octyl gallate",
+  ""
+ ],
+ "E312": [
+  "Dodecyl gallate",
+  ""
+ ],
+ "E313": [
+  "Ethyl gallate",
+  ""
+ ],
+ "E314": [
+  "Guaiacum",
+  "antioxidant"
+ ],
+ "E315": [
+  "Erythorbic acid",
+  "antioxidant"
+ ],
+ "E316": [
+  "Sodium erythorbate",
+  "antioxidant"
+ ],
+ "E317": [
+  "Erythorbin acid",
+  ""
+ ],
+ "E318": [
+  "Calcium erythorbin",
+  ""
+ ],
+ "E319": [
+  "Tertiary-butylhydroquinone (tbhq)",
+  "antioxidant"
+ ],
+ "E320": [
+  "Butylated hydroxyanisole (bha)",
+  "antioxidant"
+ ],
+ "E321": [
+  "Butylated hydroxytoluene",
+  "antioxidant"
+ ],
+ "E322": [
+  "Lecithins",
+  "antioxidant, emulsifier"
+ ],
+ "E322A": [
+  "Oat lecithin",
+  ""
+ ],
+ "E322I": [
+  "Lecithin",
+  "antioxidant, emulsifier"
+ ],
+ "E322II": [
+  "Partially hydrolyzed lecithin",
+  "antioxidant, emulsifier"
+ ],
+ "E322III": [
+  "Lecithin‚ hydroxylated",
+  ""
+ ],
+ "E323": [
+  "Anoxomer",
+  ""
+ ],
+ "E324": [
+  "Ethoxyquin",
+  ""
+ ],
+ "E325": [
+  "Sodium lactate",
+  "antioxidant, emulsifier"
+ ],
+ "E326": [
+  "Potassium lactate",
+  "antioxidant, emulsifier"
+ ],
+ "E327": [
+  "Calcium lactate",
+  "thickener"
+ ],
+ "E328": [
+  "Ammonium lactate",
+  ""
+ ],
+ "E329": [
+  "Magnesium lactate",
+  ""
+ ],
+ "E330": [
+  "Citric acid",
+  "antioxidant, sequestrant"
+ ],
+ "E331": [
+  "Sodium citrates",
+  "emulsifier, sequestrant"
+ ],
+ "E331I": [
+  "Monosodium citrate",
+  "emulsifier, sequestrant"
+ ],
+ "E331II": [
+  "Disodium citrate",
+  "emulsifier, sequestrant"
+ ],
+ "E331III": [
+  "Trisodium citrate",
+  ""
+ ],
+ "E332": [
+  "Potassium citrates",
+  "sequestrant, stabiliser"
+ ],
+ "E332I": [
+  "Monopotassium citrate",
+  "sequestrant, stabiliser"
+ ],
+ "E332II": [
+  "Tripotassium citrate",
+  "sequestrant, stabiliser"
+ ],
+ "E333": [
+  "Calcium citrates",
+  "sequestrant, stabiliser"
+ ],
+ "E333I": [
+  "Monocalcium citrate",
+  "sequestrant, stabiliser"
+ ],
+ "E333II": [
+  "Dicalcium citrate",
+  "sequestrant, stabiliser"
+ ],
+ "E333III": [
+  "Tricalcium citrate",
+  "sequestrant, stabiliser"
+ ],
+ "E334": [
+  "L(+)-tartaric acid",
+  "antioxidant, sequestrant"
+ ],
+ "E335": [
+  "Sodium tartrates",
+  "sequestrant, stabiliser"
+ ],
+ "E335I": [
+  "Monosodium tartrate",
+  "sequestrant, stabiliser"
+ ],
+ "E335II": [
+  "Disodium tartrate",
+  "sequestrant, stabiliser"
+ ],
+ "E336": [
+  "Potassium tartrates",
+  ""
+ ],
+ "E336I": [
+  "Monopotassium tartrate",
+  ""
+ ],
+ "E336II": [
+  "Dipotassium tartrate",
+  ""
+ ],
+ "E337": [
+  "Potassium sodium tartrate",
+  "sequestrant, stabiliser"
+ ],
+ "E338": [
+  "Phosphoric acid",
+  "antioxidant, sequestrant"
+ ],
+ "E339": [
+  "Sodium phosphates",
+  "emulsifier, humectant"
+ ],
+ "E339I": [
+  "Monosodium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E339II": [
+  "Disodium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E339III": [
+  "Trisodium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E340": [
+  "Potassium phosphates",
+  "emulsifier, humectant"
+ ],
+ "E340I": [
+  "Monopotassium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E340II": [
+  "Dipotassium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E340III": [
+  "Tripotassium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E341": [
+  "Calcium phosphates",
+  "emulsifier, humectant"
+ ],
+ "E341I": [
+  "Monocalcium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E341II": [
+  "Dicalcium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E341III": [
+  "Tricalcium phosphate",
+  "emulsifier, humectant"
+ ],
+ "E342": [
+  "Ammonium phosphate",
+  "stabiliser, thickener"
+ ],
+ "E342I": [
+  "Ammonium dihydrogen phosphate",
+  ""
+ ],
+ "E342II": [
+  "Diammonium hydrogen phosphate",
+  ""
+ ],
+ "E343": [
+  "Magnesium phosphates",
+  "stabiliser, thickener"
+ ],
+ "E343I": [
+  "Monomagnesium phosphate",
+  "stabiliser, thickener"
+ ],
+ "E343II": [
+  "Dimagnesium phosphate",
+  "stabiliser, thickener"
+ ],
+ "E343III": [
+  "Trimagnesium phosphate",
+  ""
+ ],
+ "E344": [
+  "Lecithin citrate",
+  ""
+ ],
+ "E345": [
+  "Magnesium citrate",
+  ""
+ ],
+ "E349": [
+  "Ammonium malate",
+  ""
+ ],
+ "E350": [
+  "Sodium malates",
+  "humectant"
+ ],
+ "E350I": [
+  "Sodium malate",
+  "humectant"
+ ],
+ "E350II": [
+  "Sodium hydrogen malate",
+  "humectant"
+ ],
+ "E351": [
+  "Potassium malate",
+  ""
+ ],
+ "E351I": [
+  "Potassium hydrogen malate",
+  ""
+ ],
+ "E352": [
+  "Calcium malates",
+  ""
+ ],
+ "E352I": [
+  "Calcium malate",
+  ""
+ ],
+ "E352II": [
+  "Calcium hydrogen malate",
+  ""
+ ],
+ "E353": [
+  "Metatartaric acid",
+  ""
+ ],
+ "E354": [
+  "Calcium tartrate",
+  ""
+ ],
+ "E355": [
+  "Adipic acid",
+  ""
+ ],
+ "E356": [
+  "Sodium adipate",
+  ""
+ ],
+ "E357": [
+  "Potassium adipate",
+  ""
+ ],
+ "E359": [
+  "Ammonium adipate",
+  ""
+ ],
+ "E363": [
+  "Succinic acid",
+  ""
+ ],
+ "E364": [
+  "Sodium succinates",
+  ""
+ ],
+ "E364I": [
+  "Monosodium succinate",
+  ""
+ ],
+ "E364II": [
+  "Disodium succinate",
+  ""
+ ],
+ "E365": [
+  "Sodium fumarate",
+  ""
+ ],
+ "E366": [
+  "Potassium fumarate",
+  ""
+ ],
+ "E367": [
+  "Calcium fumarate",
+  ""
+ ],
+ "E368": [
+  "Ammonium fumarate",
+  ""
+ ],
+ "E369": [
+  "Alanin",
+  ""
+ ],
+ "E370": [
+  "1‚4-Heptonolactone",
+  ""
+ ],
+ "E375": [
+  "Nicotinic acid",
+  ""
+ ],
+ "E380": [
+  "Triammonium citrate",
+  ""
+ ],
+ "E381": [
+  "Ferric ammonium citrate",
+  ""
+ ],
+ "E383": [
+  "Calcium glycerophosphate",
+  ""
+ ],
+ "E384": [
+  "Isopropyl citrates",
+  "antioxidant, preservative"
+ ],
+ "E385": [
+  "Calcium disodium ethylenediaminetetraacetate",
+  "antioxidant, preservative"
+ ],
+ "E388": [
+  "Thiodipropionic acid",
+  "antioxidant"
+ ],
+ "E391": [
+  "Phytic acid",
+  ""
+ ],
+ "E392": [
+  "Extracts of rosemary",
+  ""
+ ],
+ "E399": [
+  "Calcium lactobionate",
+  ""
+ ],
+ "E400": [
+  "Alginic acid",
+  "carrier, emulsifier"
+ ],
+ "E401": [
+  "Sodium alginate",
+  "carrier, emulsifier"
+ ],
+ "E402": [
+  "Potassium alginate",
+  "carrier, emulsifier"
+ ],
+ "E403": [
+  "Ammonium alginate",
+  "carrier, emulsifier"
+ ],
+ "E404": [
+  "Calcium alginate",
+  "carrier, humectant"
+ ],
+ "E405": [
+  "Propane-1‚2-diol alginate",
+  "carrier, emulsifier"
+ ],
+ "E406": [
+  "Agar",
+  "carrier, emulsifier"
+ ],
+ "E407": [
+  "Carrageenan",
+  "carrier, emulsifier"
+ ],
+ "E407A": [
+  "Processed eucheuma seaweed",
+  "carrier, emulsifier"
+ ],
+ "E408": [
+  "Bakers yeast glycan",
+  ""
+ ],
+ "E409": [
+  "Arabinogalactan",
+  ""
+ ],
+ "E410": [
+  "Locust bean gum",
+  "emulsifier, stabiliser"
+ ],
+ "E411": [
+  "E411 food additive",
+  ""
+ ],
+ "E412": [
+  "Guar gum",
+  "emulsifier, stabiliser"
+ ],
+ "E413": [
+  "Tragacanth",
+  "emulsifier, stabiliser"
+ ],
+ "E414": [
+  "Acacia gum",
+  "carrier, emulsifier"
+ ],
+ "E414A": [
+  "E414a food additive",
+  "carrier, emulsifier"
+ ],
+ "E415": [
+  "Xanthan gum",
+  "emulsifier, stabiliser"
+ ],
+ "E416": [
+  "Karaya-gum",
+  "emulsifier, stabiliser"
+ ],
+ "E417": [
+  "Tara gum",
+  "stabiliser, thickener"
+ ],
+ "E418": [
+  "Gellan gum",
+  "stabiliser, thickener"
+ ],
+ "E418II": [
+  "Low-acyl clarified gellan gum",
+  ""
+ ],
+ "E419": [
+  "Gum ghatti",
+  "stabiliser, thickener"
+ ],
+ "E420": [
+  "Sorbitol",
+  "humectant, sequestrant"
+ ],
+ "E420I": [
+  "D-sorbitol",
+  "humectant, sequestrant"
+ ],
+ "E420II": [
+  "Sorbitol syrup",
+  "humectant, sequestrant"
+ ],
+ "E421": [
+  "Mannitol",
+  "humectant, stabiliser"
+ ],
+ "E422": [
+  "Glycerol",
+  "humectant, thickener"
+ ],
+ "E424": [
+  "Curdlan",
+  "stabiliser, thickener"
+ ],
+ "E425": [
+  "Konjac",
+  "carrier, emulsifier"
+ ],
+ "E425I": [
+  "Konjac gum",
+  "carrier, emulsifier"
+ ],
+ "E425II": [
+  "Konjac glucomannan",
+  "carrier, emulsifier"
+ ],
+ "E426": [
+  "Soybean hemicellulose",
+  ""
+ ],
+ "E427": [
+  "Cassia gum",
+  "emulsifier, stabiliser"
+ ],
+ "E428": [
+  "Gelatine",
+  ""
+ ],
+ "E429": [
+  "Peptone",
+  ""
+ ],
+ "E430": [
+  "Polyoxyethylene (8) stearate",
+  "emulsifier"
+ ],
+ "E431": [
+  "Polyoxyethylene (40) stearate",
+  "emulsifier"
+ ],
+ "E432": [
+  "Polyoxyethylene sorbitan monolaurate",
+  "emulsifier, stabiliser"
+ ],
+ "E433": [
+  "Polyoxyethylene sorbitan monooleate",
+  "emulsifier, stabiliser"
+ ],
+ "E434": [
+  "Polyoxyethylene sorbitan monopalmitate",
+  "emulsifier"
+ ],
+ "E435": [
+  "Polyoxyethylene sorbitan monostearate",
+  "emulsifier, stabiliser"
+ ],
+ "E436": [
+  "Polyoxyethylene sorbitan tristearate",
+  "emulsifier, stabiliser"
+ ],
+ "E440": [
+  "Pectins",
+  "emulsifier, stabiliser"
+ ],
+ "E440AII": [
+  "Sodium pectate",
+  "emulsifier, stabiliser"
+ ],
+ "E440AIII": [
+  "Potassium pectate",
+  "emulsifier, stabiliser"
+ ],
+ "E440AIV": [
+  "Ammonium Pectate",
+  "emulsifier, stabiliser"
+ ],
+ "E440I": [
+  "Non-amidated pectin",
+  "emulsifier, stabiliser"
+ ],
+ "E440II": [
+  "Amidated pectin",
+  "emulsifier, stabiliser"
+ ],
+ "E441": [
+  "Superglycerinated hydrogenated rapeseed oil",
+  ""
+ ],
+ "E442": [
+  "Ammonium phosphatides",
+  "emulsifier"
+ ],
+ "E443": [
+  "Brominated vegetable oil",
+  ""
+ ],
+ "E444": [
+  "Sucrose acetate isobutyrate",
+  "emulsifier, stabiliser"
+ ],
+ "E445": [
+  "Glycerol esters of wood rosin",
+  "emulsifier, stabiliser"
+ ],
+ "E445I": [
+  "Glycerol ester of gum rosin",
+  ""
+ ],
+ "E445II": [
+  "Glycerol ester of tall oil rosin",
+  ""
+ ],
+ "E446": [
+  "Succistearin",
+  ""
+ ],
+ "E450": [
+  "Diphosphates",
+  "emulsifier, humectant"
+ ],
+ "E450I": [
+  "Disodium diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E450II": [
+  "Trisodium diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E450III": [
+  "Tetrasodium diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E450IV": [
+  "Dipotassium dihydrogenpyrophosphate",
+  "emulsifier, humectant"
+ ],
+ "E450IX": [
+  "Magnesium dihydrogen diphosphate",
+  ""
+ ],
+ "E450V": [
+  "Tetrapotassium diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E450VI": [
+  "Dicalcium diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E450VII": [
+  "Calcium dihydrogen diphosphate",
+  "emulsifier, humectant"
+ ],
+ "E451": [
+  "Triphosphates",
+  "emulsifier, humectant"
+ ],
+ "E451I": [
+  "Pentasodium triphosphate",
+  "emulsifier, humectant"
+ ],
+ "E451II": [
+  "Pentapotassium triphosphate",
+  "emulsifier, humectant"
+ ],
+ "E451III": [
+  "Sodium potassium triphosphate",
+  ""
+ ],
+ "E452": [
+  "Polyphosphates",
+  "emulsifier, humectant"
+ ],
+ "E452I": [
+  "Sodium polyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E452II": [
+  "Potassium polyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E452III": [
+  "Sodium calcium polyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E452IV": [
+  "Calcium polyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E452V": [
+  "Ammonium polyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E452VI": [
+  "Sodium tripolyphosphate",
+  "emulsifier, humectant"
+ ],
+ "E457": [
+  "Alpha-Cyclodextrine",
+  "stabiliser, thickener"
+ ],
+ "E458": [
+  "Gamma-Cyclodextrine",
+  "stabiliser, thickener"
+ ],
+ "E459": [
+  "Beta-cyclodextrine",
+  "carrier, stabiliser"
+ ],
+ "E460": [
+  "Cellulose",
+  "carrier, emulsifier"
+ ],
+ "E460I": [
+  "Microcrystalline cellulose",
+  "carrier, emulsifier"
+ ],
+ "E460II": [
+  "Powdered cellulose",
+  "carrier, emulsifier"
+ ],
+ "E461": [
+  "Methyl cellulose",
+  "emulsifier, stabiliser"
+ ],
+ "E462": [
+  "Ethyl cellulose",
+  "carrier, thickener"
+ ],
+ "E463": [
+  "Hydroxypropyl cellulose",
+  "emulsifier, stabiliser"
+ ],
+ "E464": [
+  "Hydroxypropyl methyl cellulose",
+  "emulsifier, stabiliser"
+ ],
+ "E465": [
+  "Ethyl methyl cellulose",
+  "emulsifier, stabiliser"
+ ],
+ "E466": [
+  "Sodium carboxy methyl cellulose",
+  "emulsifier, humectant"
+ ],
+ "E467": [
+  "Ethulose",
+  "emulsifier, stabiliser"
+ ],
+ "E468": [
+  "Cross-linked sodium carboxymethylcellulose",
+  "stabiliser, thickener"
+ ],
+ "E469": [
+  "Enzymatically hydrolysed carboxymethylcellulose",
+  "stabiliser, thickener"
+ ],
+ "E470": [
+  "Sodium/potassium/calcium and magnesium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E470A": [
+  "Sodium/potassium and calcium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E470AI": [
+  "Sodium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E470AII": [
+  "Potassium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E470AIII": [
+  "Calcium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E470B": [
+  "Magnesium salts of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E471": [
+  "Mono- and diglycerides of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E472": [
+  "Acid esters of mono- and diglycerides of fatty acids",
+  ""
+ ],
+ "E472A": [
+  "Acetic acid esters of mono- and diglycerides of fatty acids",
+  "emulsifier, sequestrant"
+ ],
+ "E472B": [
+  "Lactic acid esters of mono- and diglycerides of fatty acids",
+  "emulsifier, sequestrant"
+ ],
+ "E472C": [
+  "Citric acid esters of mono- and diglycerides of fatty acids",
+  "antioxidant, emulsifier"
+ ],
+ "E472D": [
+  "Tartaric acid esters of mono- and diglycerides of fatty acids",
+  ""
+ ],
+ "E472E": [
+  "Mono- and diacetyltartaric acid esters of mono- and diglycerides of fatty acids",
+  "emulsifier, sequestrant"
+ ],
+ "E472F": [
+  "Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids",
+  ""
+ ],
+ "E472G": [
+  "Succinylated monoglycerides",
+  ""
+ ],
+ "E473": [
+  "Sucrose esters of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E473A": [
+  "Oligoesters of sucrose type I",
+  "emulsifier, stabiliser"
+ ],
+ "E474": [
+  "Sucroglycerides",
+  "emulsifier"
+ ],
+ "E475": [
+  "Polyglycerol esters of fatty acids",
+  "emulsifier, stabiliser"
+ ],
+ "E476": [
+  "Polyglycerol polyricinoleate",
+  "emulsifier"
+ ],
+ "E477": [
+  "Propane-1‚2-diol esters of fatty acids",
+  "emulsifier"
+ ],
+ "E478": [
+  "Lactylated fatty acid esters of glycerol and propane-1",
+  ""
+ ],
+ "E479B": [
+  "Thermally oxidised soya bean oil interacted with mono- and diglycerides of fatty acids",
+  "emulsifier"
+ ],
+ "E481": [
+  "Sodium stearoyl-2-lactylate",
+  "emulsifier, stabiliser"
+ ],
+ "E481II": [
+  "Sodium oleyl lactylate",
+  ""
+ ],
+ "E482": [
+  "Calcium stearoyl-2-lactylate",
+  "emulsifier, stabiliser"
+ ],
+ "E482I": [
+  "Calcium stearoyl lactylate",
+  ""
+ ],
+ "E482II": [
+  "Calcium oleyl lactylate",
+  ""
+ ],
+ "E483": [
+  "Stearyl tartrate",
+  ""
+ ],
+ "E484": [
+  "Stearyl citrate",
+  "antioxidant, emulsifier"
+ ],
+ "E485": [
+  "Sodium stearoyl fumarate",
+  ""
+ ],
+ "E486": [
+  "Calcium stearoyl fumarate",
+  ""
+ ],
+ "E487": [
+  "Sodium dodecyl sulfate",
+  ""
+ ],
+ "E488": [
+  "Ethoxylated Mono- and Di-Glycerides",
+  ""
+ ],
+ "E489": [
+  "Methyl glucoside-coconut oil ester",
+  ""
+ ],
+ "E491": [
+  "Sorbitan monostearate",
+  "emulsifier"
+ ],
+ "E492": [
+  "Sorbitan tristearate",
+  "emulsifier, stabiliser"
+ ],
+ "E493": [
+  "Sorbitan monolaurate",
+  "emulsifier, stabiliser"
+ ],
+ "E494": [
+  "Sorbitan monooleate",
+  "emulsifier, stabiliser"
+ ],
+ "E495": [
+  "Sorbitan monopalmitate",
+  "emulsifier"
+ ],
+ "E496": [
+  "Sorbitan trioleate",
+  ""
+ ],
+ "E500": [
+  "Sodium carbonates",
+  "stabiliser, thickener"
+ ],
+ "E500I": [
+  "Sodium carbonate",
+  "stabiliser, thickener"
+ ],
+ "E500II": [
+  "Sodium hydrogen carbonate",
+  "stabiliser, thickener"
+ ],
+ "E500III": [
+  "Sodium sesquicarbonate",
+  "stabiliser, thickener"
+ ],
+ "E501": [
+  "Potassium carbonates",
+  "stabiliser"
+ ],
+ "E501I": [
+  "Potassium carbonate",
+  "stabiliser"
+ ],
+ "E501II": [
+  "Potassium hydrogen carbonate",
+  "stabiliser"
+ ],
+ "E502": [
+  "Carbonates",
+  ""
+ ],
+ "E503": [
+  "Ammonium carbonates",
+  ""
+ ],
+ "E503I": [
+  "Ammonium carbonate",
+  ""
+ ],
+ "E503II": [
+  "Ammonium hydrogen carbonate",
+  ""
+ ],
+ "E504": [
+  "Magnesium carbonates",
+  "carrier"
+ ],
+ "E504I": [
+  "Magnesium carbonate",
+  "carrier"
+ ],
+ "E504II": [
+  "Magnesium hydroxide carbonate",
+  "carrier"
+ ],
+ "E505": [
+  "Ferrous carbonate",
+  ""
+ ],
+ "E507": [
+  "Hydrochloric acid",
+  ""
+ ],
+ "E508": [
+  "Potassium chloride",
+  "stabiliser, thickener"
+ ],
+ "E509": [
+  "Calcium chloride",
+  "stabiliser, thickener"
+ ],
+ "E510": [
+  "Ammonium chloride",
+  ""
+ ],
+ "E511": [
+  "Magnesium chloride",
+  "stabiliser, coagulant"
+ ],
+ "E512": [
+  "Stannous chloride",
+  "antioxidant"
+ ],
+ "E513": [
+  "Sulphuric acid",
+  ""
+ ],
+ "E514": [
+  "Sodium sulphates",
+  ""
+ ],
+ "E514I": [
+  "Sodium sulphate",
+  ""
+ ],
+ "E514II": [
+  "Sodium hydrogen sulphate",
+  ""
+ ],
+ "E515": [
+  "Potassium sulphates",
+  ""
+ ],
+ "E515I": [
+  "Potassium sulphate",
+  ""
+ ],
+ "E515II": [
+  "Potassium hydrogen sulphate",
+  ""
+ ],
+ "E516": [
+  "Calcium sulphate",
+  "sequestrant, stabiliser"
+ ],
+ "E517": [
+  "Ammonium sulphate",
+  ""
+ ],
+ "E518": [
+  "Magnesium sulphate",
+  ""
+ ],
+ "E519": [
+  "Copper sulphate",
+  ""
+ ],
+ "E520": [
+  "Aluminium sulphate",
+  ""
+ ],
+ "E521": [
+  "Aluminium sodium sulphate",
+  ""
+ ],
+ "E522": [
+  "Aluminium potassium sulphate",
+  ""
+ ],
+ "E523": [
+  "Aluminium ammonium sulphate",
+  "stabiliser"
+ ],
+ "E524": [
+  "Sodium hydroxide",
+  ""
+ ],
+ "E525": [
+  "Potassium hydroxide",
+  ""
+ ],
+ "E526": [
+  "Calcium hydroxide",
+  ""
+ ],
+ "E527": [
+  "Ammonium hydroxide",
+  ""
+ ],
+ "E528": [
+  "Magnesium hydroxide",
+  ""
+ ],
+ "E529": [
+  "Calcium oxide",
+  ""
+ ],
+ "E530": [
+  "Magnesium oxide",
+  ""
+ ],
+ "E535": [
+  "Sodium ferrocyanide",
+  ""
+ ],
+ "E536": [
+  "Potassium ferrocyanide",
+  ""
+ ],
+ "E537": [
+  "Ferrous hexacyanomanganate",
+  ""
+ ],
+ "E538": [
+  "Calcium ferrocyanide",
+  ""
+ ],
+ "E539": [
+  "Sodium thiosulfate",
+  "antioxidant, sequestrant"
+ ],
+ "E541": [
+  "Sodium aluminium phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E541I": [
+  "Acid sodium aluminium phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E541II": [
+  "Alkaline sodium aluminium phosphate",
+  "emulsifier, stabiliser"
+ ],
+ "E542": [
+  "Bone phosphate",
+  "emulsifier, humectant"
+ ],
+ "E543": [
+  "E543 food additive",
+  ""
+ ],
+ "E546": [
+  "Magnesium pyrophosphate",
+  ""
+ ],
+ "E550": [
+  "Sodium silicate",
+  ""
+ ],
+ "E550II": [
+  "Sodium metasilicate",
+  ""
+ ],
+ "E551": [
+  "Silicon dioxide",
+  "carrier"
+ ],
+ "E552": [
+  "Calcium silicate",
+  ""
+ ],
+ "E553": [
+  "Magnesium silicates",
+  "thickener"
+ ],
+ "E553A": [
+  "Synthetic magnesium silicates",
+  "thickener"
+ ],
+ "E553AI": [
+  "Synthetic magnesium silicate",
+  "thickener"
+ ],
+ "E553AII": [
+  "Magnesium trisilicate",
+  "thickener"
+ ],
+ "E553B": [
+  "Talc",
+  "thickener"
+ ],
+ "E553I": [
+  "Magnesium silicate‚ synthetic",
+  ""
+ ],
+ "E554": [
+  "Sodium aluminium silicate",
+  ""
+ ],
+ "E555": [
+  "Potassium aluminium silicate",
+  ""
+ ],
+ "E556": [
+  "Calcium aluminium silicate",
+  ""
+ ],
+ "E557": [
+  "Hemimorphite",
+  ""
+ ],
+ "E558": [
+  "Bentonite",
+  ""
+ ],
+ "E559": [
+  "Aluminium silicate",
+  ""
+ ],
+ "E560": [
+  "Potassium silicate",
+  ""
+ ],
+ "E570": [
+  "Fatty acids",
+  ""
+ ],
+ "E572": [
+  "Magnesium stearate",
+  ""
+ ],
+ "E573": [
+  "Aluminium stearate",
+  ""
+ ],
+ "E574": [
+  "Gluconic acid",
+  ""
+ ],
+ "E575": [
+  "Glucono-delta-lactone",
+  "sequestrant"
+ ],
+ "E576": [
+  "Sodium gluconate",
+  "sequestrant, stabiliser"
+ ],
+ "E577": [
+  "Potassium gluconate",
+  "sequestrant"
+ ],
+ "E578": [
+  "Calcium gluconate",
+  "sequestrant"
+ ],
+ "E579": [
+  "Iron gluconate",
+  ""
+ ],
+ "E580": [
+  "Magnesium Gluconate",
+  ""
+ ],
+ "E585": [
+  "Ferrous lactate",
+  ""
+ ],
+ "E586": [
+  "4-hexylresorcinol",
+  ""
+ ],
+ "E620": [
+  "Glutamic acid",
+  ""
+ ],
+ "E621": [
+  "Monosodium glutamate",
+  "flavour enhancer"
+ ],
+ "E622": [
+  "Monopotassium glutamate",
+  ""
+ ],
+ "E623": [
+  "Calcium diglutamate",
+  ""
+ ],
+ "E624": [
+  "Monoammonium glutamate",
+  ""
+ ],
+ "E625": [
+  "Magnesium diglutamate",
+  ""
+ ],
+ "E626": [
+  "Guanylic acid",
+  ""
+ ],
+ "E627": [
+  "Disodium guanylate",
+  ""
+ ],
+ "E628": [
+  "Dipotassium guanylate",
+  ""
+ ],
+ "E629": [
+  "Calcium guanylate",
+  ""
+ ],
+ "E630": [
+  "Inosinic acid",
+  ""
+ ],
+ "E631": [
+  "Disodium inosinate",
+  ""
+ ],
+ "E632": [
+  "Dipotassium inosinate",
+  ""
+ ],
+ "E633": [
+  "Calcium inosinate",
+  ""
+ ],
+ "E634": [
+  "Calcium 5'-ribonucleotide",
+  ""
+ ],
+ "E635": [
+  "Disodium 5'-ribonucleotide",
+  ""
+ ],
+ "E636": [
+  "Maltol",
+  ""
+ ],
+ "E637": [
+  "Ethyl maltol",
+  ""
+ ],
+ "E640": [
+  "Glycine and its sodium salt",
+  ""
+ ],
+ "E640I": [
+  "Glycine",
+  ""
+ ],
+ "E640II": [
+  "Sodiumglycinate",
+  ""
+ ],
+ "E641": [
+  "Leucine",
+  ""
+ ],
+ "E650": [
+  "Zinc acetate",
+  ""
+ ],
+ "E710": [
+  "Spiramycin",
+  ""
+ ],
+ "E713": [
+  "Tylosin",
+  ""
+ ],
+ "E900": [
+  "Dimethylpolysiloxane and Methylphenylpolysiloxane",
+  ""
+ ],
+ "E900A": [
+  "Dimethyl polysiloxane",
+  "emulsifier"
+ ],
+ "E900B": [
+  "Methylphenylpolysiloxane",
+  ""
+ ],
+ "E901": [
+  "White and yellow beeswax",
+  "carrier, emulsifier"
+ ],
+ "E902": [
+  "Candelilla wax",
+  "carrier, emulsifier"
+ ],
+ "E903": [
+  "Carnauba wax",
+  "carrier"
+ ],
+ "E904": [
+  "Shellac",
+  ""
+ ],
+ "E905": [
+  "Synthetic wax",
+  ""
+ ],
+ "E905A": [
+  "Mineral oil",
+  ""
+ ],
+ "E905B": [
+  "Petroleum jelly",
+  ""
+ ],
+ "E905C": [
+  "Petroleum wax",
+  ""
+ ],
+ "E905CI": [
+  "Microcrystalline wax",
+  ""
+ ],
+ "E905CII": [
+  "Paraffin wax",
+  ""
+ ],
+ "E905D": [
+  "Mineral oil high viscosity",
+  ""
+ ],
+ "E905E": [
+  "Mineral oil medium viscosity",
+  ""
+ ],
+ "E905F": [
+  "Mineral oil medium and low viscosity class II",
+  ""
+ ],
+ "E905G": [
+  "Mineral oil medium and low viscosity class III",
+  ""
+ ],
+ "E906": [
+  "Benzoin resin",
+  ""
+ ],
+ "E907": [
+  "Hydrogenated poly-1-decene",
+  ""
+ ],
+ "E908": [
+  "Rice bran wax",
+  ""
+ ],
+ "E909": [
+  "Spermaceti",
+  ""
+ ],
+ "E910": [
+  "Wax ester",
+  ""
+ ],
+ "E911": [
+  "Fatty acid methyl ester",
+  ""
+ ],
+ "E912": [
+  "Montanic acid esters",
+  ""
+ ],
+ "E913": [
+  "Lanolin",
+  ""
+ ],
+ "E914": [
+  "Oxidised polyethylene wax",
+  ""
+ ],
+ "E915": [
+  "Esters of Colophane",
+  ""
+ ],
+ "E916": [
+  "Calcium iodate",
+  ""
+ ],
+ "E917": [
+  "Potassium iodate",
+  ""
+ ],
+ "E918": [
+  "Nitrogen oxides",
+  ""
+ ],
+ "E919": [
+  "Nitrosyl chloride",
+  ""
+ ],
+ "E920": [
+  "L-cysteine",
+  ""
+ ],
+ "E921": [
+  "L-cysteine hydrochloride monohydrate",
+  ""
+ ],
+ "E922": [
+  "Potassium persulfate",
+  ""
+ ],
+ "E923": [
+  "Ammonium persulfate",
+  ""
+ ],
+ "E924A": [
+  "Potassium bromate",
+  ""
+ ],
+ "E924B": [
+  "Calcium bromate",
+  ""
+ ],
+ "E925": [
+  "Chlorine",
+  ""
+ ],
+ "E926": [
+  "Chlorine dioxide",
+  ""
+ ],
+ "E927": [
+  "Azodicarbonamide and Carbamide",
+  ""
+ ],
+ "E927A": [
+  "Azodicarbonamide",
+  ""
+ ],
+ "E927B": [
+  "Carbamide",
+  ""
+ ],
+ "E928": [
+  "Benzole peroxide",
+  "preservative"
+ ],
+ "E929": [
+  "Acetone peroxide",
+  ""
+ ],
+ "E930": [
+  "Calcium peroxide",
+  ""
+ ],
+ "E932": [
+  "Nitrogen oxide",
+  ""
+ ],
+ "E938": [
+  "Argon",
+  ""
+ ],
+ "E939": [
+  "Helium",
+  ""
+ ],
+ "E940": [
+  "Dichlorodifluoromethane",
+  ""
+ ],
+ "E941": [
+  "Nitrogen",
+  "propellent gas"
+ ],
+ "E942": [
+  "Nitrous oxide",
+  "antioxidant, propellent gas"
+ ],
+ "E943A": [
+  "Butane",
+  ""
+ ],
+ "E943B": [
+  "Isobutane",
+  ""
+ ],
+ "E944": [
+  "Propane",
+  ""
+ ],
+ "E945": [
+  "Chloropentafluoroethane",
+  ""
+ ],
+ "E946": [
+  "Octafluorocyclobutane",
+  ""
+ ],
+ "E948": [
+  "Oxygen",
+  ""
+ ],
+ "E949": [
+  "Hydrogen",
+  ""
+ ],
+ "E950": [
+  "Acesulfame k",
+  "sweetener"
+ ],
+ "E951": [
+  "Aspartame",
+  "sweetener"
+ ],
+ "E952": [
+  "Cyclamic acid and its Na and Ca salts",
+  "sweetener"
+ ],
+ "E952II": [
+  "Calcium cyclamate",
+  ""
+ ],
+ "E953": [
+  "Isomalt",
+  "stabiliser, sweetener"
+ ],
+ "E954": [
+  "Saccharin and its salts",
+  "sweetener"
+ ],
+ "E954II": [
+  "Calcium saccharin",
+  ""
+ ],
+ "E954III": [
+  "Potassium saccharin",
+  ""
+ ],
+ "E955": [
+  "Sucralose",
+  "sweetener"
+ ],
+ "E956": [
+  "Alitame",
+  "sweetener"
+ ],
+ "E957": [
+  "Thaumatin",
+  "sweetener"
+ ],
+ "E958": [
+  "Glycyrrhizin",
+  "sweetener"
+ ],
+ "E959": [
+  "Neohesperidine dihydrochalcone",
+  "sweetener"
+ ],
+ "E960": [
+  "Steviol glycosides",
+  "sweetener"
+ ],
+ "E960A": [
+  "Steviol glycosides from Stevia",
+  "sweetener"
+ ],
+ "E960B": [
+  "Rebaudioside from multiple gene donors expressed in Yarrowia lipolityca",
+  "sweetener"
+ ],
+ "E960C": [
+  "Enzymatically produced steviol glycosides",
+  "sweetener"
+ ],
+ "E960D": [
+  "Glucosylated steviol glycosides",
+  "sweetener"
+ ],
+ "E961": [
+  "Neotame",
+  "sweetener"
+ ],
+ "E962": [
+  "Salt of aspartame-acesulfame",
+  "sweetener"
+ ],
+ "E963": [
+  "Tagatose",
+  "sweetener"
+ ],
+ "E964": [
+  "Polyglycitol syrup",
+  "sweetener"
+ ],
+ "E965": [
+  "Maltitol",
+  "emulsifier, humectant"
+ ],
+ "E965I": [
+  "D-Maltitol",
+  "emulsifier, humectant"
+ ],
+ "E965II": [
+  "Maltitol syrup",
+  "emulsifier, humectant"
+ ],
+ "E966": [
+  "Lactitol",
+  "emulsifier, sweetener"
+ ],
+ "E967": [
+  "Xylitol",
+  "emulsifier, humectant"
+ ],
+ "E968": [
+  "Erythritol",
+  "humectant, sweetener"
+ ],
+ "E969": [
+  "Advantame",
+  "sweetener"
+ ],
+ "E999": [
+  "Quillaia extract",
+  "emulsifier"
+ ],
+ "E999I": [
+  "Quillaia extract type 1",
+  ""
+ ],
+ "E999II": [
+  "Quillaia extract type 2",
+  ""
+ ]
+}

@@ -1,19 +1,13 @@
 # Scanner for VioletOS
 
-Use Camera to read a retail barcode, enter its digits by hand or try the included cereal sample offline. The app checks EAN-13, UPC-A and EAN-8 check digits. It requests camera access for live scanning and sends only the product code to Open Food Facts for online searches. Check packaging for the definitive ingredients and allergens. Product data from [Open Food Facts](https://world.openfoodfacts.org/) under [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
+Use the original browser app on your Violet phone. **A nearby Mac running Chrome and the Violet Apps companion is required.** The AArch64 app handles the screen and controls while the Mac renders Scanner.
 
-## Install
+1. [Download Violet Apps for Mac](https://github.com/Leanderlorenzo/Violet-Apps/releases/download/violetos-v2.0.0/Violet-Apps-2.0.0.zip). Unzip and open **Start Violet Apps.command**. Keep the Mac awake on the same Wi-Fi.
+2. In the VioletOS Store, install from **Leanderlorenzo/violetos-scanner** or [download scanner-aarch64.elf](https://github.com/Leanderlorenzo/violetos-scanner/releases/latest/download/scanner-aarch64.elf).
+3. Enter the address shown on the Mac. Compare the codes, tap Pair and type the matching code on the Mac.
 
-Find **Scanner** in the VioletOS Store or [download scanner-aarch64.elf](https://github.com/Leanderlorenzo/violetos-scanner/releases/latest/download/scanner-aarch64.elf) for an AArch64 device. The package ID is `scanner`. Keep the binary intact so the installer can read its capabilities.
+[Setup and privacy](violet/README.md) · [Original source](scanner/) · [Original HTML](Titles/Scanner.html) · [Full collection](https://github.com/Leanderlorenzo/Violet-Apps/tree/01002791f9a7d273ac290c5385bc386c2d012136)
 
-## Build
+Build this title with Violet Agent on macOS by running `python3 violet/build.py`. The result is `violet/dist/scanner-aarch64.elf`. The build uses the VioletOS package ID `scanner`.
 
-Install Violet Agent on macOS. If needed, set `VIOLET_AGENT_APP` to its .app path. Run the following command from this repository.
-
-```sh
-python3 build.py
-```
-
-The result is `dist/scanner-aarch64.elf`. No browser or web server is required.
-
-The native adaptation uses the VioletOS SDK and local device storage. It has a smaller feature set than the browser version. See the [original project](https://github.com/Leanderlorenzo/Violet-Games-Leander-Lorenzo/tree/7fd046398623c7f090586a19f7a64ec59065c679/scanner) for the source this edition is based on.
+The [previous standalone version](https://github.com/Leanderlorenzo/violetos-scanner/releases/tag/v1.0.0) remains available. Its saved data stays separate.

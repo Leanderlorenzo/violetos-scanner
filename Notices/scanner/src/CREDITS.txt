@@ -1,0 +1,8 @@
+Scanner cereal demo. Amazon.com, Amazon Berkeley Objects dataset, item B08222JNGD.
+https://registry.opendata.aws/amazon-berkeley-objects/
+https://creativecommons.org/licenses/by/4.0/
+Source photographs were cropped, mapped onto a 3D carton and rendered as video.
+Open Food Facts https://world.openfoodfacts.org/data, ODbL. Images CC BY-SA 3.0.
+Additive names and function labels adapted from Open Food Facts, ODbL 1.0.
+https://world.openfoodfacts.org/data/taxonomies/additives.json
+https://opendatacommons.org/licenses/odbl/1-0/

@@ -1,0 +1,532 @@
+.scanner {
+  /* The sheet extends beyond both sides of the image. This keeps fractional
+     camera pixels from leaking along the white panel on the tilted phone. */
+  --frame: 2.5cqw;
+  --lower-gap: 4.17cqw;
+  --lower-in: 5.28cqw;
+  --row-icon: 6.4cqw;
+  --row-gap: 3.33cqw;
+  --bleed: 2px;
+  --side: calc(var(--edge) - var(--frame));
+  height: 100%;
+  display: grid;
+  grid-template-rows: clamp(44px, 13.89cqw, 8dvh) minmax(0, 1fr) clamp(54px, 17.8cqw, 9dvh);
+  padding: var(--start) var(--frame) calc(29px + var(--safe));
+  gap: var(--g);
+}
+.scanner > header {
+  display: grid;
+  place-items: center;
+  position: relative;
+  font-size: 4.72cqw;
+}
+.scanner > header button {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.scanApps {
+  left: 0;
+}
+.scanApps .scribble {
+  width: 7.4cqw;
+  height: 7.4cqw;
+}
+.scanInfo {
+  right: 0;
+  font-size: 16px;
+}
+.scanInfo:before {
+  content: '';
+  position: absolute;
+  border: 1.6px solid;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+}
+.scanDeck,
+.lens,
+.viewfinder,
+.report {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+.lens,
+.report,
+.viewfinder,
+.viewfinder > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.scanDeck {
+  margin-inline: calc(-1 * var(--bleed));
+  border-radius: 0;
+}
+.lens {
+  inset-inline: var(--bleed);
+  width: auto;
+  background: #242424;
+}
+.viewfinder {
+  transform-origin: center;
+  will-change: transform;
+  overflow: visible;
+}
+.viewfinder > * {
+  object-fit: cover;
+  display: block;
+}
+.target {
+  filter: drop-shadow(0 1px 2px #18130077) drop-shadow(0 0 1px #14141459);
+}
+.scanMsg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 6%;
+  text-align: center;
+}
+.scanMsg > * {
+  padding: 3.6cqw 5.5cqw;
+  border-radius: 5cqw;
+  background: #fff;
+  color: #131313;
+  font-size: 4.18cqw;
+  display: inline-block;
+}
+.scanBar {
+  display: grid;
+  place-items: center;
+  margin-inline: var(--side);
+}
+.scanBar button {
+  border-radius: 100px;
+  touch-action: manipulation;
+}
+.cameraFace {
+  pointer-events: none;
+  position: relative;
+  isolation: isolate;
+  color: white;
+  min-width: 48cqw;
+  height: clamp(46px, 14.45cqw, 8dvh);
+  padding-inline: 7.5cqw;
+  border-radius: 100px;
+  font-size: clamp(15px, 4.45cqw, 20px);
+  letter-spacing: -0.018em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.35cqw;
+  transform-origin: center bottom;
+  touch-action: manipulation;
+}
+.cameraFace::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--ink);
+  z-index: -1;
+  box-shadow:
+    inset 0 1px 0 #ffffff20,
+    0 2px 0 #000,
+    0 5px 8px #0002;
+  transition: box-shadow 180ms ease-out;
+}
+.scanBar button:active {
+  opacity: 1;
+}
+.scanBar button:active .cameraFace::before,
+.scanBar button.guided .cameraFace::before {
+  box-shadow:
+    inset 0 2px 3px #0006,
+    0 1px 1px #0002;
+  transition-duration: 60ms;
+}
+.scanBar .scribble {
+  width: clamp(24px, 7.78cqw, 35px);
+  height: clamp(24px, 7.78cqw, 35px);
+  filter: invert(1);
+  transform-origin: 50% 82%;
+}
+.dismiss:active {
+  transform: scale(0.955, 0.91);
+  opacity: 1;
+  transition-duration: 70ms;
+}
+.report {
+  background: white;
+  will-change: transform;
+  overscroll-behavior: contain;
+  --opening: 0px;
+  border-radius: 6cqw 6cqw 0 0;
+}
+.report .handle {
+  width: 100%;
+  height: 13cqw;
+  display: grid;
+  place-items: center;
+  touch-action: none;
+  cursor: ns-resize;
+}
+.handle:before {
+  content: '';
+  width: 10cqw;
+  height: 4px;
+  background: #ccc;
+  border-radius: 3px;
+}
+.report .dismiss {
+  position: absolute;
+  top: 1.7cqw;
+  right: calc(var(--side) + var(--bleed));
+  width: 9.5cqw;
+  height: 9.5cqw;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--panel);
+}
+.nutrition {
+  padding-inline: calc(var(--side) + var(--bleed));
+  overflow: auto;
+  touch-action: pan-y;
+  height: calc(100% - var(--opening) - 13cqw);
+  outline: none;
+  scroll-padding: 30px 0 7cqw;
+  /* Ease the last partial row out of view above the camera button. */
+  -webkit-mask-image: linear-gradient(black calc(100% - 6.5cqw), transparent);
+  mask-image: linear-gradient(black calc(100% - 6.5cqw), transparent);
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 3.6cqw;
+  padding: 0.5cqw 0.5cqw 3.7cqw;
+  min-height: 19cqw;
+  overflow-wrap: anywhere;
+}
+.identity img {
+  width: 13cqw;
+  object-fit: contain;
+  max-height: 18cqw;
+  max-width: 14cqw;
+  transform: rotate(-5deg);
+  filter: drop-shadow(0 1px 2px #0002);
+}
+.identity h2,
+.nothing h2 {
+  letter-spacing: -0.038em;
+  line-height: 1.09;
+  font-size: 6.27cqw;
+  font-weight: 500;
+}
+.identity small {
+  display: block;
+  color: var(--muted);
+  font-size: 3.84cqw;
+  margin-top: 1cqw;
+}
+.grade {
+  display: inline-block;
+  padding: 1cqw 2.5cqw;
+  margin-top: 1.5cqw;
+  border-radius: 2.5cqw;
+  font-size: 3.5cqw;
+  background: #ffc74a;
+}
+.gradeA,
+.gradeB {
+  background: #bfe2b0;
+}
+.gradeD,
+.gradeE {
+  background: #ffc5b4;
+}
+.servings {
+  height: 15.35cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 2.95cqw 0.5cqw;
+}
+.report h3 {
+  font-size: 4.72cqw;
+  letter-spacing: -0.018em;
+}
+.basis {
+  display: flex;
+  background: var(--panel);
+  border-radius: 4.8cqw;
+  padding: 0.78cqw;
+}
+.basis button {
+  font-size: 3.9cqw;
+  min-width: 18cqw;
+  height: 9.6cqw;
+  padding: 0 3cqw;
+  border-radius: 4.1cqw;
+}
+.basis button:disabled {
+  cursor: default;
+  opacity: 1;
+}
+.basis button[aria-pressed='true'] {
+  background: var(--ink);
+  color: white;
+}
+.highlights {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: var(--g);
+}
+.stat {
+  min-width: 0;
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 4.1cqw 0.6cqw 4.45cqw;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  gap: 1.65cqw;
+  line-height: 1.12;
+}
+.stat.calories {
+  background: #ffc74a;
+}
+.stat.lowSugar {
+  background: #c7e7cc;
+}
+.stat .scribble {
+  width: 8.8cqw;
+  height: 8.8cqw;
+}
+.stat span {
+  font-size: 3.94cqw;
+  letter-spacing: -0.015em;
+}
+.stat output {
+  font-size: 6.65cqw;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+.stat output small {
+  font-size: 3.84cqw;
+  letter-spacing: -0.025em;
+}
+.grams {
+  display: grid;
+  gap: var(--lower-gap);
+  margin-top: var(--lower-gap);
+}
+.grams:empty {
+  display: none;
+}
+.nutGroup,
+.details {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 0 var(--lower-in) 1.6cqw;
+  min-width: 0;
+}
+.nutGroup h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--row-gap);
+  font-weight: 500;
+  font-size: 4.4cqw;
+  min-height: 14.8cqw;
+  padding-top: 1.25cqw;
+}
+.nutGroup .scribble,
+.checkIcon .scribble {
+  width: var(--row-icon);
+  height: var(--row-icon);
+}
+.nutRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 3cqw;
+  min-height: 12.6cqw;
+  padding-block: 2.7cqw;
+  letter-spacing: -0.016em;
+  font-size: 4.08cqw;
+  line-height: 1.24;
+  overflow-wrap: anywhere;
+  border-top: 1px solid #00000010;
+}
+.nutRow output {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  letter-spacing: -0.025em;
+}
+.nutRow small {
+  font-size: inherit;
+  color: var(--muted);
+}
+.details {
+  margin-top: var(--lower-gap);
+  padding-block: var(--lower-in);
+}
+.details p,
+.report footer,
+.looking,
+.nothing p,
+.aboutScan p {
+  font-size: 3.94cqw;
+  line-height: 1.42;
+  margin-top: 3cqw;
+  overflow-wrap: anywhere;
+}
+.aboutScan {
+  padding: 0 12px 14px;
+}
+.aboutScan p {
+  font-size: 15px;
+  margin: 10px 0;
+}
+.report footer,
+.looking {
+  font-size: 3.52cqw;
+  color: var(--muted);
+  padding: 1.2cqw 3cqw 8cqw;
+  text-align: center;
+}
+.nothing {
+  min-height: 85%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.nothing .scribble {
+  width: 20cqw;
+  height: 20cqw;
+  margin: 4cqw;
+}
+.nothing button {
+  margin-top: 6cqw;
+  background: #151515;
+  color: white;
+  border-radius: 4.8cqw;
+  padding: 3.6cqw 6cqw;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .identity img {
+    animation: boxKick 0.6s 0.13s cubic-bezier(0.28, 0.72, 0.26, 1) backwards;
+  }
+  @keyframes boxKick {
+    0% {
+      transform: translateY(9px) scale(0.72) rotate(9deg);
+      opacity: 0;
+    }
+    50% {
+      transform: rotate(-10deg) scale(1.07);
+    }
+    78% {
+      transform: rotate(-2deg) scale(0.98);
+    }
+  }
+}
+
+.expanded .lens {
+  visibility: hidden;
+}
+.scanner.matched .viewfinder {
+  border-radius: 0;
+}
+.nutrition:focus-visible {
+  outline: 2px solid #777;
+  outline-offset: -2px;
+}
+.nutrition:focus:not(:focus-visible) {
+  outline: none;
+}
+.labelCheck {
+  margin-top: var(--lower-gap);
+  border-radius: var(--radius);
+  background: var(--panel);
+  overflow: hidden;
+}
+.checkSummary {
+  display: flex;
+  align-items: center;
+  gap: var(--row-gap);
+  width: 100%;
+  padding: 5cqw var(--lower-in);
+  text-align: left;
+  touch-action: pan-y;
+}
+.checkIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.warn .checkName {
+  font-weight: 550;
+}
+.warn .checkName small {
+  font-weight: 400;
+}
+.checkName {
+  font-size: 4.26cqw;
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+  flex: 1;
+}
+.checkName small {
+  display: block;
+  font-size: 3.5cqw;
+  color: #505050;
+  margin-top: 1.1cqw;
+  line-height: 1.28;
+}
+.checkSummary > .scribble {
+  width: 4.8cqw;
+  height: 4.8cqw;
+}
+.checkSummary[aria-expanded='true'] > .scribble {
+  transform: rotate(90deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .checkSummary > .scribble {
+    transition: transform 0.32s cubic-bezier(0.25, 1.5, 0.38, 1);
+  }
+}
+.checkBody {
+  overflow: hidden;
+}
+.checkInside {
+  padding: 0 var(--lower-in) 4.65cqw;
+}
+.additive,
+.checkInside p {
+  border-top: 1px solid #0001;
+  padding: 3.55cqw 0;
+  line-height: 1.36;
+  font-size: 3.87cqw;
+  overflow-wrap: anywhere;
+}
+.additive small {
+  display: block;
+  font-size: 3.45cqw;
+  color: #555;
+  margin-top: 0.75cqw;
+}
+.additive.attention span {
+  font-weight: 560;
+}
+.checkInside p:last-child {
+  font-size: 3.5cqw;
+  color: #575757;
+  padding-bottom: 0.4cqw;
+}

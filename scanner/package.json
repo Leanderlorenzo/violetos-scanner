@@ -1,0 +1,17 @@
+{
+  "name": "violet-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/scanner.cjs && node test/additives.cjs"
+  },
+  "dependencies": {
+    "zxing-wasm": "3.1.9"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.60.0"
+  }
+}
